@@ -1,12 +1,16 @@
+
 {
-  "name": "wild-horizons",
+  "name": "wild-horizons-api",
   "version": "1.0.0",
-  "description": "a dataset of the planet’s most interesting places",
+  "description": "A lightweight REST API for exploring unique destinations worldwide using native Node.js.",
   "main": "server.js",
   "type": "module",
   "scripts": {
     "start": "node server.js"
   },
-  "author": "Tom Chant",
+  "author": "aRt",
+  "contributors": [
+    "Arpit Devashetti"
+  ],
   "license": "ISC"
 }
